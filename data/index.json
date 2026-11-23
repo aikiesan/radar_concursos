@@ -1,6 +1,10 @@
 {
  "relatorios": [
   {
+   "arquivo": "radar_vagas_2026-11-22.json",
+   "data": "2026-11-22"
+  },
+  {
    "arquivo": "radar_vagas_2026-11-15.json",
    "data": "2026-11-15"
   }
